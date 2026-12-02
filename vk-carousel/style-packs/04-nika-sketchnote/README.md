@@ -9,6 +9,7 @@
 - [Эталон лица](assets/nika-face.png), [позы](assets/nika-poses.png), [ракурсы](assets/nika-turnaround.png), [выражения лица](assets/nika-expressions.png), [пример визуальной заметки](assets/nika-sketchnote-example.png).
 - [«Переезд с Claude», проба 02](examples/iwe-migration/preview.pdf), [восемь карточек PNG](examples/iwe-migration/cards), [пара 02–03](examples/iwe-migration/seam-02-03.png), [сценарий и подпись](examples/iwe-migration/scenario.txt).
 - [ТЗ коллеге «На что я способен вместе с ИИ-средой?»](briefs/2026-12-02-think-beyond-self.md). Девять отдельных промптов, точные надписи, три пары на стыке и подпись.
+- [Самопроверка карусели с Никой](review-checklist.md). Правило перед передачей редактору, копируемый промпт и примеры замечаний по первой пробе.
 
 ## Правила оформления
 

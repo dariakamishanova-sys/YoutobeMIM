@@ -4,6 +4,8 @@
 
 [Порядок взаимодействия](../knowledge/editor-creator-workflow.md) · [Задание](production-assignment.md) · [Паспорт стиля](../style-packs/01-photo-notifications/STYLE-GUIDE.md) · [Редакторский чек-лист](carousel-review-checklist.md).
 
+Для каруселей с Никой типографику, персонажа, рисунок, палитру и бесшовные пары проверяем по [правилу самопроверки стиля «Ника · комикс и визуальные заметки»](../style-packs/04-nika-sketchnote/review-checklist.md).
+
 ## Паспорт проверки
 
 - Название карусели, версия и дата сценария: …
