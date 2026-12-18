@@ -6,4 +6,4 @@
 
 [Папки каруселей](https://drive.google.com/drive/folders/1pBeh4ch400tBnLP8Vqpotcpp6tY9NaXu) · [Материалы](https://drive.google.com/drive/folders/1Nls6NBgHGyLPxhX01ySnH59ChGFiT2Jl) · [Рабочая таблица](https://docs.google.com/spreadsheets/d/1Vv5ueTq7Yb38AIn_zz9nyph9TJIB1E8d0llI9OIpZ-0/edit#gid=20261019).
 
-Первый шаг следующей сессии по просьбе пользователя — ознакомиться с [критическим разбором](https://drive.google.com/file/d/1WPga8AATlOxKgCo5Vvy-nEsTV8lAXtoz/view), обсудить выводы и выбрать изменения. Рекомендации ещё не утверждены; принятые карусели автоматически не перерабатываются. Сессию начинает пользователь.
+Первый шаг следующей сессии по просьбе пользователя — ознакомиться с [критическим разбором](2026-10-27-style-critical-review.md), обсудить выводы и выбрать изменения. Рекомендации ещё не утверждены; принятые карусели автоматически не перерабатываются. Сессию начинает пользователь.

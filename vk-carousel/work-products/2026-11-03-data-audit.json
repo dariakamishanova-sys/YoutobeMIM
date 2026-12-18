@@ -232,27 +232,6 @@
         "permissions": null,
         "source_visibility_status": "access_not_verified"
       }
-    },
-    {
-      "kind": "passport",
-      "ok": true,
-      "metadata": {
-        "id": "1AwQe3MSALLMIYsMzf85M1h6bqMNhZ6zx",
-        "title": "Паспорт — Комикс МИМ — стиль и персонажи v1.1",
-        "mime_type": "application/vnd.google-apps.folder",
-        "size": null,
-        "url": null,
-        "file_or_folder": "folder",
-        "created_time": null,
-        "modified_time": null,
-        "parent_ids": null,
-        "drive_id": null,
-        "current_user_can_share": null,
-        "has_augmented_permissions": null,
-        "shared": null,
-        "permissions": null,
-        "source_visibility_status": "access_not_verified"
-      }
     }
   ],
   "checks": {

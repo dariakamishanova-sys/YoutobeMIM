@@ -6,7 +6,7 @@
 
 [Открыть MIM VK](https://drive.google.com/drive/folders/1pBeh4ch400tBnLP8Vqpotcpp6tY9NaXu)
 
-- [Оформление и стиль](https://drive.google.com/drive/folders/1Eq6NcbrZRy2Xy5HPoUgSbMjmSnTbZSWU): руководство MD/PDF, бриф, шаблон задания, редакторский чек-лист, самопроверка креатора, порядок передачи, персонажи, шрифты, интерфейсные и маркерные референсы.
+- [Маскоты](../Маскоты/) и [правила каруселей](../Карусели/) находятся в репозитории.
 - [Карусели](https://drive.google.com/drive/folders/1kQGQrqJCr6FbtFmKCBZ7iTSFxpKQc9v-): восемь папок выпусков; карточки и сценарные материалы находятся вместе.
 - [Планирование и таблицы](https://drive.google.com/drive/folders/1BwArce6h-8nTDvDGUNcYN-u59rDeTpFa): основная таблица МИМ и редакторская схема конвейера.
 - [Методика и разборы](https://drive.google.com/drive/folders/1KyGhcTRTIC390tro4KJsoGxinCdnaHjm): общие исследования каруселей и методы заголовков.
@@ -30,7 +30,7 @@
 
 ### Референсы
 
-[Визуальные заметки и скрайбинг](https://drive.google.com/drive/folders/1NgV9xi_y-Hmm-0KmJuZfw8FxaIllfcYX) находятся внутри оформления и стиля. [Шрифты — Montserrat Black и Manrope](https://drive.google.com/drive/folders/1vPcHWEOXZhnJWZM6uLZ_Lwo-hee-iI3O).
+
 
 ## MIM YouTube
 
